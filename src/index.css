@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar for task list */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--color-pink-200);
+  border-radius: 10px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-pink-300);
+}
+
+/* Theme overrides */
+:root[data-theme="peach"] {
+  --color-purple-50: var(--color-orange-50);
+  --color-purple-100: var(--color-orange-100);
+  --color-purple-200: var(--color-orange-200);
+  --color-purple-300: var(--color-orange-300);
+  --color-purple-400: var(--color-orange-400);
+  --color-purple-500: var(--color-orange-500);
+  --color-purple-600: var(--color-orange-600);
+  --color-purple-700: var(--color-orange-700);
+  --color-purple-900: var(--color-orange-900);
+  
+  --color-pink-50: var(--color-yellow-50);
+  --color-pink-100: var(--color-yellow-100);
+  --color-pink-200: var(--color-yellow-200);
+  --color-pink-300: var(--color-yellow-300);
+  --color-pink-400: var(--color-yellow-400);
+  --color-pink-500: var(--color-yellow-500);
+  --color-pink-600: var(--color-yellow-600);
+}
+
+:root[data-theme="pink"] {
+  --color-purple-50: var(--color-rose-50);
+  --color-purple-100: var(--color-rose-100);
+  --color-purple-200: var(--color-rose-200);
+  --color-purple-300: var(--color-rose-300);
+  --color-purple-400: var(--color-rose-400);
+  --color-purple-500: var(--color-rose-500);
+  --color-purple-600: var(--color-rose-600);
+  --color-purple-700: var(--color-rose-700);
+  --color-purple-900: var(--color-rose-900);
+}
+
+/* Dark mode overrides */
+:root[data-dark="true"] {
+  --color-slate-800: var(--color-slate-100);
+  --color-slate-900: var(--color-white);
+  --color-slate-700: var(--color-slate-200);
+  --color-slate-500: var(--color-slate-400);
+  --color-slate-400: var(--color-slate-500);
+  --color-slate-50: var(--color-slate-800);
+  --color-slate-100: var(--color-slate-700);
+  
+  --color-white: #0f172a; /* slate-900 */
+}
+:root[data-dark="true"] .bg-\[\#FAF5FF\] {
+  background-color: var(--color-slate-950) !important;
+}
